@@ -1,0 +1,6 @@
+{
+  "name": "living-looks",
+  "version": "0.4.1",
+  "description": "Eleven looks for the app, nine with a moving scene behind the chat. Open the catalogue with /look.",
+  "types": "./types/index.d.ts"
+}
